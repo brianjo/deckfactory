@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Deck Factory — Help &amp; Guide</title>
+    <style>
+      :root {
+        --bg: #f0f2f5;
+        --card: #ffffff;
+        --ink: #1c1e21;
+        --muted: #65676b;
+        --line: #dddfe2;
+        --accent: #0064d1;
+        --accent-tint: #e7f0fb;
+        --shadow: 0 1px 2px rgba(16, 24, 40, 0.06), 0 4px 16px rgba(16, 24, 40, 0.06);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #18191a;
+          --card: #242526;
+          --ink: #e4e6eb;
+          --muted: #b0b3b8;
+          --line: #3a3b3c;
+          --accent: #2d88ff;
+          --accent-tint: #1d3550;
+          --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 4px 16px rgba(0, 0, 0, 0.35);
+        }
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; }
+      body {
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        line-height: 1.55;
+      }
+      .wrap { max-width: 820px; margin: 0 auto; padding: 24px 20px 40px; }
+      header.page { margin: 4px 0 18px; }
+      header.page h1 { font-size: 1.55rem; line-height: 1.15; margin: 0 0 6px; font-weight: 700; letter-spacing: -0.01em; }
+      header.page p { margin: 0; color: var(--muted); font-size: 0.98rem; max-width: 62ch; }
+      a { color: var(--accent); }
+      .back { display: inline-block; margin-bottom: 14px; font-size: 0.92rem; text-decoration: none; }
+      .back:hover { text-decoration: underline; }
+      section.card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        box-shadow: var(--shadow);
+        padding: 18px 20px 8px;
+        margin-bottom: 16px;
+      }
+      section.card h2 { font-size: 1.08rem; margin: 0 0 8px; }
+      section.card h3 { font-size: 0.98rem; margin: 16px 0 4px; }
+      section.card p, section.card li { font-size: 0.95rem; }
+      section.card p { margin: 0 0 10px; }
+      section.card ul, section.card ol { margin: 0 0 12px; padding-left: 1.3em; }
+      section.card li { margin-bottom: 4px; }
+      table { border-collapse: collapse; width: 100%; margin: 6px 0 14px; font-size: 0.92rem; }
+      th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+      th { color: var(--muted); font-weight: 600; }
+      td.n, th.n { text-align: right; white-space: nowrap; }
+      .note {
+        background: var(--accent-tint);
+        border-radius: 10px;
+        padding: 10px 14px;
+        margin: 0 0 12px;
+        font-size: 0.93rem;
+      }
+      footer.page { color: var(--muted); font-size: 0.88rem; padding: 6px 2px 0; }
+      code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.88em; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <a class="back" href="index.html">&larr; Back to Deck Factory</a>
+      <header class="page">
+        <h1>Deck Factory — Help &amp; Guide</h1>
+        <p>Deck Factory designs fingerboard decks in your browser. Pick a shape, tune it with the controls, watch it in 3D, and download a print-ready STL. Everything runs locally in this one page — no account, no uploads, nothing leaves your computer.</p>
+      </header>
+
+      <section class="card">
+        <h2>Quick start</h2>
+        <ol>
+          <li><strong>Pick a shape</strong> from the Shape grid.</li>
+          <li><strong>Tune it</strong> — width, length, concave, kick steepness, thickness, and truck positions.</li>
+          <li><strong>Check the 3D preview</strong> — drag to rotate, scroll or pinch to zoom.</li>
+          <li><strong>Download STL.</strong> The button activates once the deck passes its solid check (watertight, all 8 truck holes open). The status line under the button shows the file name and size.</li>
+        </ol>
+        <p>If Download doesn&rsquo;t save on your device, use <strong>Open STL</strong> to open the file in a browser tab and save it from there, or <strong>Share STL file</strong> where file sharing is offered.</p>
+        <p>Want to come back to this design later? The downloaded STL stores your settings inside it — see <strong>Save &amp; reopen a design</strong> below.</p>
+      </section>
+
+      <section class="card">
+        <h2>The shapes</h2>
+        <p>Every shape shares the same chassis: an 8-hole truck pattern (Ø1.8&nbsp;mm holes on a 7.5 × 5.5&nbsp;mm pattern, standard 51.5&nbsp;mm wheelbase) and kicks that start bending 29.5&nbsp;mm from centre. Kick angles below are the tip angle at the shape&rsquo;s default length, on the Standard kick setting.</p>
+        <table>
+          <tr><th>Shape</th><th>Default size</th><th>Nose rise / angle</th><th>Tail rise / angle</th><th>Character</th></tr>
+          <tr><td>Popsicle</td><td class="n">32 mm</td><td class="n">5.4 mm · ~22°</td><td class="n">4.8 mm · ~20°</td><td>The base deck. Symmetric street shape, slightly bigger nose.</td></tr>
+          <tr><td>Egg</td><td class="n">34 mm</td><td class="n">5.2 mm · ~22°</td><td class="n">5.2 mm · ~22°</td><td>Bulged middle, twin kicks. Widest point sits forward of centre.</td></tr>
+          <tr><td>Old School</td><td class="n">34 mm</td><td class="n">1.2 mm · ~5°</td><td class="n">6.8 mm · ~28°</td><td>Nearly flat nose, big steep kicktail, tapered tail.</td></tr>
+          <tr><td>W-Concave</td><td class="n">32 mm</td><td class="n">5.4 mm · ~22°</td><td class="n">4.8 mm · ~20°</td><td>Popsicle kicks with a 0.6&nbsp;mm centre hump across the width.</td></tr>
+          <tr><td>Longboard</td><td class="n">34 × 104 mm</td><td class="n">2.2 mm · ~8°</td><td class="n">2.2 mm · ~8°</td><td>Symmetric pintail cruiser, mellow rises both ends.</td></tr>
+          <tr><td>Swallowtail Surf</td><td class="n">33 mm</td><td class="n">2.0 mm · ~9°</td><td class="n">3.8 mm · ~16°</td><td>Surf-cruiser: long gradual nose, swallowtail with a shallow scallop notch.</td></tr>
+        </table>
+      </section>
+
+      <section class="card">
+        <h2>The controls</h2>
+        <h3>Width — 30 to 36 mm (0.5 mm steps)</h3>
+        <p>Scales the outline across. Each shape has a home width (shown in the Shape grid); moving away from it stretches or narrows that shape. 32&nbsp;mm is the classic standard, 34&nbsp;mm the modern pro width.</p>
+        <h3>Length — 94 to 104 mm (1 mm steps)</h3>
+        <p>Lengthens or shortens the tips only. The wheelbase, hole pattern, and kick bend point stay anchored to the centre, so a longer deck gets longer, gentler kicks and a shorter one gets stubbier, steeper kicks.</p>
+        <h3>Concave — 0.6 to 1.8 mm (0.05 mm steps)</h3>
+        <p>How deep the deck dishes across its width — the height of the rails above the centre. More concave locks your fingers in for flips; less feels flatter and calmer.</p>
+        <h3>Kick steepness — Mellow 0.7× · Standard 1.0× · Steep 1.35×</h3>
+        <p>Multiplies the nose and tail rise of the chosen shape. On a Popsicle that works out to roughly 16° (Mellow), 22° (Standard), or 29° (Steep) at the nose — for reference, most commercial decks and molds sit between about 19° and 26°, so Standard is the realistic middle, Mellow is a cruiser feel, and Steep is deliberately exaggerated. Note the Old School&rsquo;s tail is already steep (~28° on Standard); on Steep it reaches ~35°, past anything sold commercially — fun, but a novelty.</p>
+        <p>Deck Factory kicks are smooth curves rather than a bend followed by a straight section, so the angle builds gradually and peaks at the tip. A Deck Factory deck can feel a touch mellower than a commercial deck with the same headline angle.</p>
+        <h3>Plate thickness — 2.2 · 2.5 · 2.8 mm</h3>
+        <p>The deck&rsquo;s slab thickness. 2.5&nbsp;mm matches a 5-ply wood deck. Thinner is lighter and flexier; thicker is stiffer and heavier, and kinder to resin prints.</p>
+        <h3>Truck position — front and rear, ±10 mm (0.5 mm steps)</h3>
+        <p>Each truck slides independently along the centreline, in toward the middle or out toward its tip, and the wheelbase readout updates live. The app keeps every hole at least 1.5&nbsp;mm from the deck&rsquo;s edge. The kick bend stays anchored — sliding a truck outward puts it further up its kick, which changes how the deck pops.</p>
+      </section>
+
+      <section class="card">
+        <h2>Specs readout</h2>
+        <p>Above the Download button you&rsquo;ll see the overall size, the current wheelbase, the hole pattern, and the <strong>solid check</strong>. The solid check verifies the generated mesh is watertight with all 8 holes open; Download stays disabled until it passes, so any STL you get is ready to slice.</p>
+      </section>
+
+      <section class="card">
+        <h2>Save &amp; reopen a design</h2>
+        <h3>How it works</h3>
+        <p>Every STL you download from Deck Factory carries its own settings inside the file. A binary STL starts with an 80-byte header that slicers completely ignore, so Deck Factory writes the design there — shape, width, length, concave, kick steepness, thickness, and both truck positions. The file prints exactly like any other STL; the settings are just along for the ride.</p>
+        <h3>Reopening a design</h3>
+        <ol>
+          <li>Click <strong>Open a saved deck&hellip;</strong> (under the Download button) and choose the STL — or drag the file onto the app page and drop it.</li>
+          <li>Every control is restored to the saved design and the deck regenerates. Keep editing, or download an updated STL.</li>
+        </ol>
+        <p>To check it&rsquo;s working: download a deck, change any setting so the page looks different, then open the file you just downloaded — the page snaps back to the downloaded design.</p>
+        <h3>Which files work — and which don&rsquo;t</h3>
+        <ul>
+          <li><strong>STLs downloaded from Deck Factory since this feature was added</strong> — these are the ones that reopen.</li>
+          <li><strong>Older Deck Factory downloads don&rsquo;t have settings in them.</strong> There&rsquo;s no way to recover a design from the geometry alone, so an older STL can&rsquo;t be reopened for editing — you&rsquo;d rebuild the design with the controls and download a fresh copy.</li>
+          <li><strong>An STL re-saved by another program</strong> (a mesh editor, some slicers) may have had its header rewritten, which erases the settings.</li>
+          <li><strong>3MF files and STLs from anywhere else</strong> never carried Deck Factory settings in the first place.</li>
+        </ul>
+        <p>When a file has no settings to read, the page doesn&rsquo;t change — instead, the status line under the Download button shows a &ldquo;Couldn&rsquo;t open that file&rdquo; note explaining why. If nothing on the page moved after opening a file, look there first.</p>
+        <h3>The settings .json</h3>
+        <p><strong>Save settings (.json)</strong> writes the same settings as a small, human-readable JSON file — a backup for a design you care about, protection against an STL being re-saved by another app, or an easy way to share just the recipe. It opens through <strong>Open a saved deck&hellip;</strong> or drag-and-drop, exactly like an STL.</p>
+      </section>
+
+      <section class="card">
+        <h2>Printing your deck</h2>
+        <ul>
+          <li><strong>Resin:</strong> print on edge for the strongest tail points — layer lines then run along the deck instead of across the thin tips.</li>
+          <li><strong>FDM:</strong> on edge works too, with a brim and supports under the kicks, and slow outer walls. Expect to clean up the holes with a 1.8&nbsp;mm bit if they print tight.</li>
+          <li><strong>Hardware:</strong> the holes fit standard fingerboard trucks (baseplate pattern 7.5 × 5.5&nbsp;mm). Kingpin and axle nuts are unaffected by deck thickness in the 2.2–2.8&nbsp;mm range.</li>
+          <li><strong>Finish:</strong> a light sand knocks down layer lines on the rails; foam tape or grip goes on top as usual.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>License — what you can do with your decks</h2>
+        <div class="note">
+          <strong>The output is yours.</strong> Any STL you design and download here — and any deck you print from it — may be used for <strong>any purpose at all</strong>: print it, give it away, or sell the decks you make. No royalty, no permission needed. If you share or sell decks made with Deck Factory, a credit such as &ldquo;Designed with Deck Factory by Brian Johnson&rdquo; would be appreciated, but it is not required.
+        </div>
+        <p>The Deck Factory application itself is free software, licensed under the <strong>GNU General Public License, version 3</strong> — you can copy it, share it, and modify it under the GPL&rsquo;s terms. The full license text is in the <a href="LICENSE">LICENSE</a> file alongside the app.</p>
+        <p>All six shapes are original designs created for this app, drawn from scratch — no commercial deck was copied or traced.</p>
+      </section>
+
+      <footer class="page">
+        <span>Deck Factory by Brian Johnson · Help page v1.1, December 2026</span>
+      </footer>
+    </div>
+  </body>
+</html>
