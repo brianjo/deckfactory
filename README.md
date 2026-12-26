@@ -2,6 +2,8 @@
 
 A free fingerboard deck designer by Brian Johnson. Pick a shape, tune it, and download a print-ready STL — no install, it runs in your browser.
 
+**Try it live: [deckfactory.cc](https://deckfactory.cc)**
+
 Open `index.html` to start designing. The full guide is in [`help.html`](help.html).
 
 ## What you can do
